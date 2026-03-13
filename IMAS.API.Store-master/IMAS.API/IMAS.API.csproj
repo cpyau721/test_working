@@ -1,0 +1,313 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>IMAS.API</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Controllers\Example\**" />
+    <Compile Remove="Controllers\Store\**" />
+    <Compile Remove="Features\adjustment\**" />
+    <Compile Remove="Features\adjustment_detail\**" />
+    <Compile Remove="Features\ambil_alih\**" />
+    <Compile Remove="Features\ambil_alih_details\**" />
+    <Compile Remove="Features\baris\**" />
+    <Compile Remove="Features\Example\**" />
+    <Compile Remove="Features\item_details\**" />
+    <Compile Remove="Features\item_master\**" />
+    <Compile Remove="Features\item_price\**" />
+    <Compile Remove="Features\jenis_store\**" />
+    <Compile Remove="Features\justifikasi_pelupusan\**" />
+    <Compile Remove="Features\lembaga_pelupusan\**" />
+    <Compile Remove="Features\lembaga_pelupusan_ahli\**" />
+    <Compile Remove="Features\measurement\**" />
+    <Compile Remove="Features\pelaksanaan_pelupusan\**" />
+    <Compile Remove="Features\pelaksanaan_pelupusan_item_detail\**" />
+    <Compile Remove="Features\pemeriksaan_pelupusan\**" />
+    <Compile Remove="Features\pemeriksaan_pelupusan_store\**" />
+    <Compile Remove="Features\pemulangan_stok\**" />
+    <Compile Remove="Features\pemulangan_stok_details\**" />
+    <Compile Remove="Features\pemverifikasi_store\**" />
+    <Compile Remove="Features\pemverifikasi_store_ahli\**" />
+    <Compile Remove="Features\petak\**" />
+    <Compile Remove="Features\prestasi_store\**" />
+    <Compile Remove="Features\prestasi_store_details\**" />
+    <Compile Remove="Features\prestasi_store_kriteria\**" />
+    <Compile Remove="Features\rak\**" />
+    <Compile Remove="Features\seksyen_store\**" />
+    <Compile Remove="Features\status_item\**" />
+    <Compile Remove="Features\StoreType\**" />
+    <Compile Remove="Features\store_keluar\**" />
+    <Compile Remove="Features\store_keluar_details_store\**" />
+    <Compile Remove="Features\store_keluar_store\**" />
+    <Compile Remove="Features\store_lupus\**" />
+    <Compile Remove="Features\store_lupus_details\**" />
+    <Compile Remove="Features\store_pembungkusan\**" />
+    <Compile Remove="Features\store_pembungkusan_details\**" />
+    <Compile Remove="Features\store_terima\**" />
+    <Compile Remove="Features\store_terima_details\**" />
+    <Compile Remove="Features\stor_pegawai_stor\**" />
+    <Compile Remove="Features\syor_pemeriksaan_pelupusan\**" />
+    <Compile Remove="Features\tingkat_store\**" />
+    <Compile Remove="Migrations_bak\**" />
+    <Compile Remove="Shared\Domain\Car\**" />
+    <Compile Remove="Shared\Domain\Example\**" />
+    <Compile Remove="Shared\Domain\Store\**" />
+    <Content Remove="Controllers\Example\**" />
+    <Content Remove="Controllers\Store\**" />
+    <Content Remove="Features\adjustment\**" />
+    <Content Remove="Features\adjustment_detail\**" />
+    <Content Remove="Features\ambil_alih\**" />
+    <Content Remove="Features\ambil_alih_details\**" />
+    <Content Remove="Features\baris\**" />
+    <Content Remove="Features\Example\**" />
+    <Content Remove="Features\item_details\**" />
+    <Content Remove="Features\item_master\**" />
+    <Content Remove="Features\item_price\**" />
+    <Content Remove="Features\jenis_store\**" />
+    <Content Remove="Features\justifikasi_pelupusan\**" />
+    <Content Remove="Features\lembaga_pelupusan\**" />
+    <Content Remove="Features\lembaga_pelupusan_ahli\**" />
+    <Content Remove="Features\measurement\**" />
+    <Content Remove="Features\pelaksanaan_pelupusan\**" />
+    <Content Remove="Features\pelaksanaan_pelupusan_item_detail\**" />
+    <Content Remove="Features\pemeriksaan_pelupusan\**" />
+    <Content Remove="Features\pemeriksaan_pelupusan_store\**" />
+    <Content Remove="Features\pemulangan_stok\**" />
+    <Content Remove="Features\pemulangan_stok_details\**" />
+    <Content Remove="Features\pemverifikasi_store\**" />
+    <Content Remove="Features\pemverifikasi_store_ahli\**" />
+    <Content Remove="Features\petak\**" />
+    <Content Remove="Features\prestasi_store\**" />
+    <Content Remove="Features\prestasi_store_details\**" />
+    <Content Remove="Features\prestasi_store_kriteria\**" />
+    <Content Remove="Features\rak\**" />
+    <Content Remove="Features\seksyen_store\**" />
+    <Content Remove="Features\status_item\**" />
+    <Content Remove="Features\StoreType\**" />
+    <Content Remove="Features\store_keluar\**" />
+    <Content Remove="Features\store_keluar_details_store\**" />
+    <Content Remove="Features\store_keluar_store\**" />
+    <Content Remove="Features\store_lupus\**" />
+    <Content Remove="Features\store_lupus_details\**" />
+    <Content Remove="Features\store_pembungkusan\**" />
+    <Content Remove="Features\store_pembungkusan_details\**" />
+    <Content Remove="Features\store_terima\**" />
+    <Content Remove="Features\store_terima_details\**" />
+    <Content Remove="Features\stor_pegawai_stor\**" />
+    <Content Remove="Features\syor_pemeriksaan_pelupusan\**" />
+    <Content Remove="Features\tingkat_store\**" />
+    <Content Remove="Migrations_bak\**" />
+    <Content Remove="Shared\Domain\Car\**" />
+    <Content Remove="Shared\Domain\Example\**" />
+    <Content Remove="Shared\Domain\Store\**" />
+    <EmbeddedResource Remove="Controllers\Example\**" />
+    <EmbeddedResource Remove="Controllers\Store\**" />
+    <EmbeddedResource Remove="Features\adjustment\**" />
+    <EmbeddedResource Remove="Features\adjustment_detail\**" />
+    <EmbeddedResource Remove="Features\ambil_alih\**" />
+    <EmbeddedResource Remove="Features\ambil_alih_details\**" />
+    <EmbeddedResource Remove="Features\baris\**" />
+    <EmbeddedResource Remove="Features\Example\**" />
+    <EmbeddedResource Remove="Features\item_details\**" />
+    <EmbeddedResource Remove="Features\item_master\**" />
+    <EmbeddedResource Remove="Features\item_price\**" />
+    <EmbeddedResource Remove="Features\jenis_store\**" />
+    <EmbeddedResource Remove="Features\justifikasi_pelupusan\**" />
+    <EmbeddedResource Remove="Features\lembaga_pelupusan\**" />
+    <EmbeddedResource Remove="Features\lembaga_pelupusan_ahli\**" />
+    <EmbeddedResource Remove="Features\measurement\**" />
+    <EmbeddedResource Remove="Features\pelaksanaan_pelupusan\**" />
+    <EmbeddedResource Remove="Features\pelaksanaan_pelupusan_item_detail\**" />
+    <EmbeddedResource Remove="Features\pemeriksaan_pelupusan\**" />
+    <EmbeddedResource Remove="Features\pemeriksaan_pelupusan_store\**" />
+    <EmbeddedResource Remove="Features\pemulangan_stok\**" />
+    <EmbeddedResource Remove="Features\pemulangan_stok_details\**" />
+    <EmbeddedResource Remove="Features\pemverifikasi_store\**" />
+    <EmbeddedResource Remove="Features\pemverifikasi_store_ahli\**" />
+    <EmbeddedResource Remove="Features\petak\**" />
+    <EmbeddedResource Remove="Features\prestasi_store\**" />
+    <EmbeddedResource Remove="Features\prestasi_store_details\**" />
+    <EmbeddedResource Remove="Features\prestasi_store_kriteria\**" />
+    <EmbeddedResource Remove="Features\rak\**" />
+    <EmbeddedResource Remove="Features\seksyen_store\**" />
+    <EmbeddedResource Remove="Features\status_item\**" />
+    <EmbeddedResource Remove="Features\StoreType\**" />
+    <EmbeddedResource Remove="Features\store_keluar\**" />
+    <EmbeddedResource Remove="Features\store_keluar_details_store\**" />
+    <EmbeddedResource Remove="Features\store_keluar_store\**" />
+    <EmbeddedResource Remove="Features\store_lupus\**" />
+    <EmbeddedResource Remove="Features\store_lupus_details\**" />
+    <EmbeddedResource Remove="Features\store_pembungkusan\**" />
+    <EmbeddedResource Remove="Features\store_pembungkusan_details\**" />
+    <EmbeddedResource Remove="Features\store_terima\**" />
+    <EmbeddedResource Remove="Features\store_terima_details\**" />
+    <EmbeddedResource Remove="Features\stor_pegawai_stor\**" />
+    <EmbeddedResource Remove="Features\syor_pemeriksaan_pelupusan\**" />
+    <EmbeddedResource Remove="Features\tingkat_store\**" />
+    <EmbeddedResource Remove="Migrations_bak\**" />
+    <EmbeddedResource Remove="Shared\Domain\Car\**" />
+    <EmbeddedResource Remove="Shared\Domain\Example\**" />
+    <EmbeddedResource Remove="Shared\Domain\Store\**" />
+    <None Remove="Controllers\Example\**" />
+    <None Remove="Controllers\Store\**" />
+    <None Remove="Features\adjustment\**" />
+    <None Remove="Features\adjustment_detail\**" />
+    <None Remove="Features\ambil_alih\**" />
+    <None Remove="Features\ambil_alih_details\**" />
+    <None Remove="Features\baris\**" />
+    <None Remove="Features\Example\**" />
+    <None Remove="Features\item_details\**" />
+    <None Remove="Features\item_master\**" />
+    <None Remove="Features\item_price\**" />
+    <None Remove="Features\jenis_store\**" />
+    <None Remove="Features\justifikasi_pelupusan\**" />
+    <None Remove="Features\lembaga_pelupusan\**" />
+    <None Remove="Features\lembaga_pelupusan_ahli\**" />
+    <None Remove="Features\measurement\**" />
+    <None Remove="Features\pelaksanaan_pelupusan\**" />
+    <None Remove="Features\pelaksanaan_pelupusan_item_detail\**" />
+    <None Remove="Features\pemeriksaan_pelupusan\**" />
+    <None Remove="Features\pemeriksaan_pelupusan_store\**" />
+    <None Remove="Features\pemulangan_stok\**" />
+    <None Remove="Features\pemulangan_stok_details\**" />
+    <None Remove="Features\pemverifikasi_store\**" />
+    <None Remove="Features\pemverifikasi_store_ahli\**" />
+    <None Remove="Features\petak\**" />
+    <None Remove="Features\prestasi_store\**" />
+    <None Remove="Features\prestasi_store_details\**" />
+    <None Remove="Features\prestasi_store_kriteria\**" />
+    <None Remove="Features\rak\**" />
+    <None Remove="Features\seksyen_store\**" />
+    <None Remove="Features\status_item\**" />
+    <None Remove="Features\StoreType\**" />
+    <None Remove="Features\store_keluar\**" />
+    <None Remove="Features\store_keluar_details_store\**" />
+    <None Remove="Features\store_keluar_store\**" />
+    <None Remove="Features\store_lupus\**" />
+    <None Remove="Features\store_lupus_details\**" />
+    <None Remove="Features\store_pembungkusan\**" />
+    <None Remove="Features\store_pembungkusan_details\**" />
+    <None Remove="Features\store_terima\**" />
+    <None Remove="Features\store_terima_details\**" />
+    <None Remove="Features\stor_pegawai_stor\**" />
+    <None Remove="Features\syor_pemeriksaan_pelupusan\**" />
+    <None Remove="Features\tingkat_store\**" />
+    <None Remove="Migrations_bak\**" />
+    <None Remove="Shared\Domain\Car\**" />
+    <None Remove="Shared\Domain\Example\**" />
+    <None Remove="Shared\Domain\Store\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Controllers\Store1\adjustmentController.cs" />
+    <Compile Remove="Controllers\Store1\adjustment_detailController.cs" />
+    <Compile Remove="Controllers\Store1\ambil_alihController.cs" />
+    <Compile Remove="Controllers\Store1\ambil_alih_detailsController.cs" />
+    <Compile Remove="Controllers\Store1\barisController.cs" />
+    <Compile Remove="Controllers\Store1\ImageController.cs" />
+    <Compile Remove="Controllers\Store1\item_detailsController.cs" />
+    <Compile Remove="Controllers\Store1\item_masterController.cs" />
+    <Compile Remove="Controllers\Store1\item_priceController.cs" />
+    <Compile Remove="Controllers\Store1\jenis_storeController.cs" />
+    <Compile Remove="Controllers\Store1\justifikasi_pelupusanController.cs" />
+    <Compile Remove="Controllers\Store1\lembaga_pelupusanController.cs" />
+    <Compile Remove="Controllers\Store1\lembaga_pelupusan_ahliController.cs" />
+    <Compile Remove="Controllers\Store1\measurementController.cs" />
+    <Compile Remove="Controllers\Store1\pelaksanaan_pelupusanController.cs" />
+    <Compile Remove="Controllers\Store1\pelaksanaan_pelupusan_item_detailController.cs" />
+    <Compile Remove="Controllers\Store1\pemeriksaan_pelupusanController.cs" />
+    <Compile Remove="Controllers\Store1\pemeriksaan_pelupusan_storeController.cs" />
+    <Compile Remove="Controllers\Store1\pemulangan_stokController.cs" />
+    <Compile Remove="Controllers\Store1\pemulangan_stok_detailsController.cs" />
+    <Compile Remove="Controllers\Store1\pemverifikasi_storeController.cs" />
+    <Compile Remove="Controllers\Store1\pemverifikasi_store_ahliController.cs" />
+    <Compile Remove="Controllers\Store1\petakController.cs" />
+    <Compile Remove="Controllers\Store1\prestasi_storeController.cs" />
+    <Compile Remove="Controllers\Store1\prestasi_store_detailsController.cs" />
+    <Compile Remove="Controllers\Store1\prestasi_store_kriteriaController.cs" />
+    <Compile Remove="Controllers\Store1\rakController.cs" />
+    <Compile Remove="Controllers\Store1\seksyen_storeController.cs" />
+    <Compile Remove="Controllers\Store1\status_itemController.cs" />
+    <Compile Remove="Controllers\Store1\store_keluarController.cs" />
+    <Compile Remove="Controllers\Store1\store_keluar_details_storeController.cs" />
+    <Compile Remove="Controllers\Store1\store_keluar_storeController.cs" />
+    <Compile Remove="Controllers\Store1\store_lupusController.cs" />
+    <Compile Remove="Controllers\Store1\store_lupus_detailsController.cs" />
+    <Compile Remove="Controllers\Store1\store_pembungkusanController.cs" />
+    <Compile Remove="Controllers\Store1\store_pembungkusan_detailsController.cs" />
+    <Compile Remove="Controllers\Store1\store_terimaController.cs" />
+    <Compile Remove="Controllers\Store1\store_terima_detailsController.cs" />
+    <Compile Remove="Controllers\Store1\Stor_PegawaiStorController.cs" />
+    <Compile Remove="Controllers\Store1\syor_pemeriksaan_pelupusanController.cs" />
+    <Compile Remove="Controllers\Store1\tingkat_storeController.cs" />
+    <Compile Remove="Shared\Domain\Store1\adjustmentEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\adjustment_detailEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\ambil_alihEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\ambil_alih_detailsEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\barisEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\item_detailsEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\item_masterEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\item_priceEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\jenis_storeEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\justifikasi_pelupusanEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\lembaga_pelupusanEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\lembaga_pelupusan_ahliEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\measurementEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\pelaksanaan_pelupusanEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\pelaksanaan_pelupusan_item_detailEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\pemeriksaan_pelupusanEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\pemeriksaan_pelupusan_storeEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\pemulangan_stokEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\pemulangan_stok_detailsEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\pemverifikasi_storeEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\pemverifikasi_store_ahliEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\petakEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\prestasi_storeEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\prestasi_store_detailsEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\prestasi_store_kriteriaEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\rakEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\seksyen_storeEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\status_itemEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\store_keluarEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\store_keluar_details_storeEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\store_keluar_storeEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\store_lupusEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\store_lupus_detailsEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\store_pembungkusanEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\store_pembungkusan_detailsEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\store_terimaEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\store_terima_detailsEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\syor_pemeriksaan_pelupusanEntities.cs" />
+    <Compile Remove="Shared\Domain\Store1\tingkat_storeEntities.cs" />
+    <Compile Remove="Shared\Infrastructure\Persistence\CarDbContext.cs" />
+    <Compile Remove="Shared\Infrastructure\Persistence\ExampleDbContext.cs" />
+    <Compile Remove="Shared\Infrastructure\Persistence\StoreDbContext.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.0.0" />
+    <PackageReference Include="MediatR" Version="12.5.0" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.4">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Scalar.AspNetCore" Version="2.2.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Features\stok_terimaan_stok\" />
+    <Folder Include="Migrations\" />
+    <Folder Include="Shared\Infrastructure\Behavior\" />
+    <Folder Include="Shared\Infrastructure\Migrations\" />
+    <Folder Include="Shared\Infrastructure\Persistence\" />
+    <Folder Include="Shared\Utilities\" />
+  </ItemGroup>
+
+</Project>
